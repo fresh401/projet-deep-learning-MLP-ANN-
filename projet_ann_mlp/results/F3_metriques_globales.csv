@@ -1,0 +1,4 @@
+Moyenne,Precision,Recall,F1
+macro,1.0,1.0,1.0
+micro,1.0,1.0,1.0
+weighted,1.0,1.0,1.0
