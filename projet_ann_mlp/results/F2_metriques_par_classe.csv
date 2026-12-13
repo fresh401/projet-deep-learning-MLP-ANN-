@@ -1,4 +1,0 @@
-Classe,TP,FP,FN,TN,Precision,Recall,Spécificité,F1,Taux d'erreur
-setosa,7,0,0,16,1.0,1.0,1.0,1.0,0.0
-versicolor,8,0,0,15,1.0,1.0,1.0,1.0,0.0
-virginica,8,0,0,15,1.0,1.0,1.0,1.0,0.0

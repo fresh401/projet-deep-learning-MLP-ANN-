@@ -1,6 +1,0 @@
-Feature,Signification,Type,Unité/modalités,Valeurs/plage,Rôle et justification
-sepal_length,Longueur du sépale,Numérique continue,cm,4.3 – 7.9,Entrée : morphologie de la fleur
-sepal_width,Largeur du sépale,Numérique continue,cm,2.0 – 4.4,Entrée
-petal_length,Longueur du pétale,Numérique continue,cm,1.0 – 6.9,Entrée (très discriminante)
-petal_width,Largeur du pétale,Numérique continue,cm,0.1 – 2.5,Entrée (très discriminante)
-species,Espèce d'iris (cible),Catégorielle (3 modalités),"0=setosa, 1=versicolor, 2=virginica",50 exemples par classe,Cible de classification multiclasse

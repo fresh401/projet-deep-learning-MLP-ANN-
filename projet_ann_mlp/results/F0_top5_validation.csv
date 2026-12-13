@@ -1,6 +1,0 @@
-Config,Architecture,Activation,Loss val (moy.),Acc val
-reg-es,"[4, 64, 64, 3]",relu,0.1296,0.927
-init=constant,"[4, 8, 3]",relu,0.144,0.936
-batch_size=64,"[4, 8, 3]",relu,0.1442,0.873
-activation=sigmoid,"[4, 8, 3]",sigmoid,0.1474,0.891
-epochs=100,"[4, 8, 3]",relu,0.1487,0.873
